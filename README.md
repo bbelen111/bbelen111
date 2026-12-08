@@ -10,7 +10,7 @@ Full-stack developer building local-first mobile apps, web platforms, and automa
 | :--- | :--- | :--- | :--- |
 | **[Energy Map](https://github.com/bbelen111/calorieintaketracker)** | Local-first iOS & Android calorie and energy-balance tracker that dynamically recalculates daily TDEE (BMR, NEAT, steps, exercise, EPOC, TEF, and adaptive thermogenesis). | React, Vite, Capacitor, Dexie/IndexedDB, SQLite, Supabase, Vercel API | [Source & Screenshots](https://github.com/bbelen111/calorieintaketracker) |
 | **[Energy Map DB Pipeline](https://github.com/bbelen111/calorieintaketracker-db-pipeline)** | ETL pipeline that ingests, normalizes, and indexes large nutrition datasets into Supabase (PostgreSQL) and offline SQLite catalogs. | JavaScript, Node.js, PostgreSQL, SQLite | [Source](https://github.com/bbelen111/calorieintaketracker-db-pipeline) |
-| **[ScholarPath AdDU](https://github.com/yunoejay/ScholarPathAdDU)** | Centralized scholarship discovery, eligibility filtering, and application tracking platform for Ateneo de Davao University students *(Capstone)*. | React, Vite, Supabase, Vercel | [Live Demo](https://your-scholarpath-link.vercel.app) • [Source](https://github.com/yunoejay/ScholarPathAdDU) |
+| **[ScholarPath AdDU](https://github.com/yunoejay/ScholarPathAdDU)** | Centralized scholarship discovery, eligibility filtering, and application tracking platform for Ateneo de Davao University students *(Capstone)*. | React, Vite, Supabase, Vercel | [Live Demo](https:scholarpath.site) • [Source](https://github.com/yunoejay/ScholarPathAdDU) |
 | **OHA Travelers Inn PMS** | Collaborative property management system built to streamline reservations, room tracking, and front-desk workflows. | JavaScript, Full-Stack Web | *Private Repo (Demo on Request)* |
 
 ---
@@ -23,5 +23,4 @@ Full-stack developer building local-first mobile apps, web platforms, and automa
 ---
 
 ### Connect
-* **Email:** your.email@addu.edu.ph
-* **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
+* **Email:** bjabelen@addu.edu.ph
