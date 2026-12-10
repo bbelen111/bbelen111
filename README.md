@@ -18,7 +18,7 @@ Full-stack developer building local-first mobile apps, web platforms, and automa
 ### Tech Stack
 * **Frontend & Mobile:** JavaScript (ES6+), TypeScript, React, Vite, Tailwind CSS, Capacitor (iOS/Android), HTML/CSS
 * **Backend & Databases:** Node.js, PostgreSQL, Supabase (Auth, RLS, RPCs), SQLite (`sql.js`), IndexedDB (Dexie), REST APIs
-* **Cloud & Tooling:** Git, GitHub Actions (CI/CD), Vercel, Render, Figma
+* **Cloud & Tooling:** Git, GitHub Actions (CI/CD), Vercel, Render, Google Antigravity, OpenCode
 
 ---
 
