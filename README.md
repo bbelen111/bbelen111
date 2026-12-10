@@ -1,5 +1,5 @@
 ### Hi, I'm Brendon Justine Belen 👋
-**BS Computer Science Senior @ Ateneo de Davao University** • Davao City, PH  
+**BS Information Technology Senior @ Ateneo de Davao University** • Davao City, PH  
 Full-stack developer building local-first mobile apps, web platforms, and automated data pipelines. Currently looking for a **Full-Stack Developer OJT / Internship** where I can ship production features across the stack.
 
 ---
